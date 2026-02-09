@@ -1,0 +1,10 @@
+{
+  "name": "Slider Video",
+  "version": "1.0",
+  "author": "superhac",
+  "description": "A desktop slider theme with video preview.",
+  "preview_image": "preview.png",
+  "supported_screens": 3,
+  "type": "cab",
+  "change_log": "what changed in this version?"
+}
